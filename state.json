@@ -8,8 +8,10 @@
   "daily_message_group": "GPV2.2",
   "daily_message_id": 646,
   "day_hashes": {
-    "2026-12-06": "bde47a208a9922f79277ded9feff9c623201b4c30464c82b4ac6759199723d22",
+    "2026-12-06": "014319cda2befd5578a07cd7355f2bb19811e29ccb49fbcd0ee16e19c1ae217b",
     "2026-12-07": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
   },
-  "pending_notifications": []
+  "pending_notifications": [
+    "⚡ Оновлено графік на сьогодні. Основне повідомлення актуалізовано."
+  ]
 }
