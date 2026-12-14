@@ -3,13 +3,13 @@
   "last_sent_date": "2026-10-07",
   "last_no_data_date": "2026-09-08",
   "last_gym_reminder_date": "2026-10-06",
-  "daily_message_date": "2026-12-13",
+  "daily_message_date": "2026-12-14",
   "daily_message_chat_id": "-1003534397203",
   "daily_message_group": "GPV2.2",
-  "daily_message_id": 664,
+  "daily_message_id": 666,
   "day_hashes": {
-    "2026-12-13": "c9d8e5a60bf1bc97b9d2f09c8f1a67a308345ad1b921c4f094508eefb80e2036",
-    "2026-12-14": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    "2026-12-14": "386e15808004b179e62f56d8bb5ce21291557ec0dc13e18b0fbfcf359f01c575",
+    "2026-12-15": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
   },
   "pending_notifications": []
 }
